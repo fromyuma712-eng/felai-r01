@@ -1,0 +1,8 @@
+# Research 01B-B1: 検証器の効果の上限（papers/preregistration_r01b.md）
+experiment: r01b_b1
+models:
+  - {repo: mlx-community/Qwen3.5-9B-4bit, revision: 8b2b98c00a6b4d291155e4890773ca8f769aee53}
+  - {repo: mlx-community/Qwen3-14B-4bit, revision: a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4}
+chains: [3001, 3002, 3003, 3004, 3005, 3006, 3007, 3008]
+budget_ratios: [0.5, 2]
+B_read_ratio: 4

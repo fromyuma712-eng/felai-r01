@@ -1,0 +1,21 @@
+== mlx-community/Qwen3.5-9B-4bit @ 8b2b98c00a  load 1.0s
+  prompt=  555 rep=0 prefill=  981.49 tok/s gen= 28.85 tok/s ttft=0.659s peak=5.833GB swapΔ=0MB
+  prompt=  555 rep=1 prefill=  977.37 tok/s gen= 28.67 tok/s ttft=0.649s peak=5.833GB swapΔ=0MB
+  prompt=  555 rep=2 prefill=  980.56 tok/s gen= 28.61 tok/s ttft=0.646s peak=5.833GB swapΔ=0MB
+  prompt= 2075 rep=0 prefill=  999.82 tok/s gen= 28.22 tok/s ttft=2.159s peak=6.584GB swapΔ=0MB
+  prompt= 2075 rep=1 prefill= 1032.64 tok/s gen= 28.21 tok/s ttft=2.094s peak=6.584GB swapΔ=0MB
+  prompt= 2075 rep=2 prefill= 1031.41 tok/s gen=  28.1 tok/s ttft=2.095s peak=6.584GB swapΔ=0MB
+  prompt= 8231 rep=0 prefill= 1044.43 tok/s gen= 27.11 tok/s ttft=7.965s peak=6.785GB swapΔ=0MB
+  prompt= 8231 rep=1 prefill= 1044.41 tok/s gen= 27.36 tok/s ttft=7.971s peak=6.785GB swapΔ=0MB
+  prompt= 8231 rep=2 prefill= 1051.46 tok/s gen= 29.48 tok/s ttft=7.916s peak=6.785GB swapΔ=0MB
+== mlx-community/Qwen3-14B-4bit @ a4d9b2df59  load 1.2s
+  prompt=  555 rep=0 prefill=  561.62 tok/s gen= 17.62 tok/s ttft=1.032s peak=8.908GB swapΔ=0MB
+  prompt=  555 rep=1 prefill=  562.44 tok/s gen= 17.68 tok/s ttft=1.029s peak=8.908GB swapΔ=0MB
+  prompt=  555 rep=2 prefill=  562.84 tok/s gen= 17.68 tok/s ttft=1.028s peak=8.908GB swapΔ=0MB
+  prompt= 2075 rep=0 prefill=  546.93 tok/s gen= 16.94 tok/s ttft=3.837s peak=9.222GB swapΔ=0MB
+  prompt= 2075 rep=1 prefill=  557.11 tok/s gen= 16.94 tok/s ttft=3.768s peak=9.222GB swapΔ=0MB
+  prompt= 2075 rep=2 prefill=  556.34 tok/s gen=  16.9 tok/s ttft=3.773s peak=9.222GB swapΔ=0MB
+  prompt= 8231 rep=0 prefill=   517.8 tok/s gen= 15.25 tok/s ttft=15.945s peak=10.225GB swapΔ=0MB
+  prompt= 8231 rep=1 prefill=  512.47 tok/s gen= 15.25 tok/s ttft=16.11s peak=10.225GB swapΔ=0MB
+  prompt= 8231 rep=2 prefill=  509.63 tok/s gen= 15.23 tok/s ttft=16.2s peak=10.225GB swapΔ=0MB
+saved: runs/stage0/stage0_20260923_232020.jsonl

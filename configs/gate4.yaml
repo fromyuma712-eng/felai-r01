@@ -1,0 +1,8 @@
+# Gate 4（Micro Pilot）: LLM Extractive vs LLM Abstractive、G0 -> G1、少数の予算と chain
+experiment: gate4
+model: {repo: mlx-community/Qwen3.5-9B-4bit, revision: 8b2b98c00a6b4d291155e4890773ca8f769aee53}
+chains: [204, 205, 206]
+generations: 2
+policies: [llm_extractive, llm_abstractive]
+budget_ratios: [0.5, 2]
+B_read_ratio: 4

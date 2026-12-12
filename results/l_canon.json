@@ -1,0 +1,20 @@
+{
+ "task_generator_version": "alchemy-0.2.0",
+ "tokenizer_repo": "mlx-community/Qwen3.5-9B-4bit",
+ "seeds": 200,
+ "L_canon_median": 215.0,
+ "L_canon_min": 208,
+ "L_canon_max": 222,
+ "raw_experience_tokens_per_gen_median": [
+  1510.0,
+  1374.0,
+  1502.0
+ ],
+ "B_transfer_candidates": {
+  "0.25": 54,
+  "0.5": 108,
+  "1": 215,
+  "2": 430,
+  "4": 860
+ }
+}

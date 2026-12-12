@@ -1,0 +1,26 @@
+model mlx-community/Qwen3.5-9B-4bit @ 8b2b98c00a
+  seed=207 llm_extractive   B=0.5  g=0 G=0.000 R=0.33 Fmem=0.00 Fuse=0.30 mem=90/110 build=3.1s eval=22.7s
+  seed=207 llm_extractive   B=0.5  g=1 G=0.000 R=0.52 Fmem=0.00 Fuse=0.76 mem=104/110 build=3.0s eval=25.2s
+  seed=207 llm_extractive   B=2    g=0 G=0.083 R=0.62 Fmem=0.00 Fuse=0.39 mem=434/442 build=10.6s eval=35.7s
+  seed=207 llm_extractive   B=2    g=1 G=0.000 R=0.00 Fmem=0.00 Fuse=0.00 mem=0/442 build=11.4s eval=19.5s
+  seed=207 llm_abstractive  B=0.5  g=0 G=0.000 R=0.00 Fmem=1.00 Fuse=0.00 mem=110/110 build=6.9s eval=22.0s
+  seed=207 llm_abstractive  B=0.5  g=1 G=0.000 R=0.00 Fmem=1.00 Fuse=0.00 mem=109/110 build=8.2s eval=25.8s
+  seed=207 llm_abstractive  B=2    g=0 G=0.139 R=0.43 Fmem=0.71 Fuse=0.00 mem=435/442 build=19.5s eval=35.3s
+  seed=207 llm_abstractive  B=2    g=1 G=0.111 R=0.48 Fmem=0.70 Fuse=0.00 mem=433/442 build=19.8s eval=36.8s
+  seed=208 llm_extractive   B=0.5  g=0 G=0.000 R=0.29 Fmem=0.00 Fuse=0.35 mem=101/106 build=3.2s eval=25.8s
+  seed=208 llm_extractive   B=0.5  g=1 G=0.025 R=0.33 Fmem=0.00 Fuse=0.58 mem=94/106 build=3.2s eval=24.3s
+  seed=208 llm_extractive   B=2    g=0 G=0.050 R=0.62 Fmem=0.00 Fuse=0.54 mem=423/426 build=5.6s eval=38.1s
+  seed=208 llm_extractive   B=2    g=1 G=0.075 R=0.76 Fmem=0.00 Fuse=0.61 mem=407/426 build=5.9s eval=36.8s
+  seed=208 llm_abstractive  B=0.5  g=0 G=0.000 R=0.29 Fmem=0.40 Fuse=0.05 mem=99/106 build=7.4s eval=24.5s
+  seed=208 llm_abstractive  B=0.5  g=1 G=0.000 R=0.29 Fmem=0.40 Fuse=0.05 mem=99/106 build=7.5s eval=24.5s
+  seed=208 llm_abstractive  B=2    g=0 G=0.100 R=0.38 Fmem=0.38 Fuse=0.00 mem=157/426 build=7.1s eval=25.3s
+  seed=208 llm_abstractive  B=2    g=1 G=0.100 R=0.57 Fmem=0.43 Fuse=0.08 mem=240/426 build=9.9s eval=30.6s
+  seed=209 llm_extractive   B=0.5  g=0 G=0.032 R=0.43 Fmem=0.00 Fuse=0.42 mem=105/108 build=3.0s eval=18.6s
+  seed=209 llm_extractive   B=0.5  g=1 G=0.000 R=0.48 Fmem=0.00 Fuse=0.68 mem=87/108 build=3.0s eval=18.2s
+  seed=209 llm_extractive   B=2    g=0 G=0.129 R=0.62 Fmem=0.00 Fuse=0.41 mem=406/432 build=9.8s eval=27.7s
+  seed=209 llm_extractive   B=2    g=1 G=0.129 R=0.86 Fmem=0.00 Fuse=0.51 mem=426/432 build=5.7s eval=29.8s
+  seed=209 llm_abstractive  B=0.5  g=0 G=0.000 R=0.00 Fmem=1.00 Fuse=0.00 mem=107/108 build=7.2s eval=17.8s
+  seed=209 llm_abstractive  B=0.5  g=1 G=0.000 R=0.19 Fmem=0.60 Fuse=0.24 mem=106/108 build=7.5s eval=18.5s
+  seed=209 llm_abstractive  B=2    g=0 G=0.000 R=0.10 Fmem=0.80 Fuse=0.10 mem=182/432 build=7.9s eval=20.2s
+  seed=209 llm_abstractive  B=2    g=1 G=0.000 R=0.10 Fmem=0.85 Fuse=0.05 mem=212/432 build=8.9s eval=21.2s
+finished gate4b

@@ -1,0 +1,8 @@
+# Gate 2（安定性）: 同一条件を2回（gate2_a / gate2_b）実行し、Memory と評価出力の一致を比べる
+experiment: gate2_a
+model: {repo: mlx-community/Qwen3.5-9B-4bit, revision: 8b2b98c00a6b4d291155e4890773ca8f769aee53}
+chains: [203]
+generations: 2
+policies: [gold, llm_extractive, llm_abstractive]
+budget_ratios: [1]
+B_read_ratio: 4

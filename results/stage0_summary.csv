@@ -1,0 +1,7 @@
+model,target_prompt_tokens,n,prompt_tokens,output_tokens,prefill_tok_s,prefill_sd,generation_tok_s,generation_sd,ttft_s,wall_s,mlx_peak_GB,swap_delta_MB,distinct_outputs,thermal,q_self_prelim
+qwen3-14b-4bit,512,3,555,256.0,562.3,0.622,17.66,0.035,1.03,15.542,8.908,0.0,1,nominal,0
+qwen3-14b-4bit,2048,3,2075,256.0,553.46,5.668,16.927,0.023,3.793,18.932,9.222,0.0,1,nominal,0
+qwen3-14b-4bit,8192,3,8231,256.0,513.3,4.148,15.243,0.012,16.085,32.894,10.225,0.0,1,nominal,0
+qwen3.5-9b-4bit,512,3,555,256.0,979.807,2.161,28.71,0.125,0.651,9.588,5.833,0.0,1,nominal,0
+qwen3.5-9b-4bit,2048,3,2075,256.0,1021.29,18.604,28.177,0.067,2.116,11.222,6.584,0.0,1,nominal,0
+qwen3.5-9b-4bit,8192,3,8231,256.0,1046.767,4.065,27.983,1.302,7.951,17.131,6.785,0.0,1,nominal,0

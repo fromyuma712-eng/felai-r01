@@ -1,0 +1,8 @@
+# Gate 1 事前確認（v0.4）: Gold / No Memory の floor・ceiling を chain ごとに見る（G0のみ）
+experiment: gate1_check_v04
+model: {repo: mlx-community/Qwen3.5-9B-4bit, revision: 8b2b98c00a6b4d291155e4890773ca8f769aee53}
+chains: [201, 202, 203, 204]
+generations: 1
+policies: [gold, no_memory]
+budget_ratios: [1]
+B_read_ratio: 4

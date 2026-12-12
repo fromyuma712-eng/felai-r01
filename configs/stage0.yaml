@@ -1,0 +1,14 @@
+# Stage 0 — M6 benchmark（プロトコル §13）
+# revision は初回実行時の snapshot を固定する（null なら最新を取得し、実際の revision を記録する）
+models:
+  - name: qwen3.5-9b-4bit
+    repo: mlx-community/Qwen3.5-9B-4bit
+    revision: null
+    quantization: 4bit (MLX affine)
+  - name: qwen3-14b-4bit
+    repo: mlx-community/Qwen3-14B-4bit
+    revision: null
+    quantization: 4bit (MLX affine)
+prompt_tokens: [512, 2048, 8192]
+max_output_tokens: 256
+repeats: 3

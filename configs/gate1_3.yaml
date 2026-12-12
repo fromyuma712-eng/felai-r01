@@ -1,0 +1,8 @@
+# Gate 1（予算較正）と Gate 3（Memory signal）: LLM は評価にのみ使う
+experiment: gate1_3
+model: {repo: mlx-community/Qwen3.5-9B-4bit, revision: 8b2b98c00a6b4d291155e4890773ca8f769aee53}
+chains: [201, 202]
+generations: 3
+policies: [no_memory, gold, full_raw, ref_abstractive, ref_extractive]
+budget_ratios: [0.25, 0.5, 1, 2, 4]
+B_read_ratio: 4

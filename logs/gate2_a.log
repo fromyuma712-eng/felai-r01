@@ -1,0 +1,8 @@
+model mlx-community/Qwen3.5-9B-4bit @ 8b2b98c00a
+  seed=203 gold             B=0    g=0 G=0.943 R=1.00 Fmem=0.00 Fuse=0.00 mem=216/0 build=0.0s eval=27.6s
+  seed=203 gold             B=0    g=1 G=0.943 R=1.00 Fmem=0.00 Fuse=0.00 mem=216/0 build=0.0s eval=28.0s
+  seed=203 llm_extractive   B=1    g=0 G=0.029 R=0.52 Fmem=0.00 Fuse=0.58 mem=215/216 build=4.1s eval=28.7s
+  seed=203 llm_extractive   B=1    g=1 G=0.029 R=0.52 Fmem=0.00 Fuse=0.58 mem=215/216 build=4.5s eval=28.9s
+  seed=203 llm_abstractive  B=1    g=0 G=0.143 R=0.24 Fmem=0.75 Fuse=0.00 mem=208/216 build=11.7s eval=26.4s
+  seed=203 llm_abstractive  B=1    g=1 G=0.143 R=0.29 Fmem=0.68 Fuse=0.00 mem=209/216 build=12.7s eval=26.5s
+finished gate2_a
