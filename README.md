@@ -1,6 +1,10 @@
 # FELAI-R01 — Irreversible Memory Handoff under Hard Transfer Budgets
 
 [![test](https://github.com/fromyuma712-eng/felai-r01/actions/workflows/test.yml/badge.svg)](https://github.com/fromyuma712-eng/felai-r01/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![python: 3.12+](https://img.shields.io/badge/python-3.12%2B-lightgrey.svg)
+
+日本語 | [English](README.en.md)
 
 LLM エージェントが世代を重ねて経験を引き継ぐとき、**転送できる記憶の量に厳しい上限がある**条件で、何を書き残せば次の世代の成績（G）が上がるかを測る小規模な実験。ローカルの 4bit 量子化モデル（Qwen3.5-9B・Qwen3-14B、MLX）で動かした。
 
@@ -33,6 +37,10 @@ uv run python -m felai.tasks.measure_lcanon                   # L_canon 測定
 - 各 Gate の結果: `papers/gate_report.md`
 - 事前登録と変更履歴: `papers/preregistration.md`（基準を後から動かしていないことの記録）
 
+## 貢献
+
+不具合の報告と提案は [CONTRIBUTING.md](CONTRIBUTING.md)、脆弱性の報告は [SECURITY.md](SECURITY.md) を見てください。変更の経緯は [CHANGELOG.md](CHANGELOG.md) にあります。
+
 ## AI の使用について
 
 研究の原案（プロトコル）は ChatGPT（OpenAI）との対話で作り、実装・実行・集計の大半は Claude（Anthropic）に任せた。作者は、問いの設定、事前登録の基準、Go／No-Go の判断を担った。
@@ -44,4 +52,3 @@ uv run python -m felai.tasks.measure_lcanon                   # L_canon 測定
 ## ライセンス
 
 MIT License（[LICENSE](LICENSE)）
-
